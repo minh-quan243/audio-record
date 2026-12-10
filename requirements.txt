@@ -1,0 +1,30 @@
+# Python 3.10
+# Cài đặt:  pip install -r requirements.txt
+# torch/torchaudio bản GPU (CUDA 12.1) lấy từ kho của PyTorch:
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# ===== Deep learning =====
+torch==2.5.1
+torchaudio==2.5.1
+transformers==5.3.0
+accelerate==1.13.0          # cần cho device_map="auto" trong llm_summary.py
+huggingface_hub==1.7.2
+
+# ===== Speech: phân vai người nói =====
+pyannote.audio==3.1.1
+
+# ===== Xử lý âm thanh =====
+numpy==1.26.4
+scipy==1.15.3
+soundfile==0.13.1
+sounddevice==0.5.5          # thu âm micro cho real-time.py
+
+# ===== Dữ liệu & đánh giá =====
+datasets==4.7.0
+jiwer==4.0.0                # tính WER trong using.py
+tqdm==4.67.3
+matplotlib==3.10.8
+
+# ===== Tiện ích =====
+python-dotenv==1.2.2        # đọc HF_TOKEN từ file .env
+PyYAML==6.0.3

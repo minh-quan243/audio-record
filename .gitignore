@@ -1,0 +1,32 @@
+# ===== Bí mật =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== Model & dữ liệu (rất nặng, tải lại bằng download*.py) =====
+phowhisper_local_model/
+pyannote_local_model/
+vivos_local/
+
+# ===== File âm thanh & kết quả chạy =====
+*.wav
+*.mp3
+*.flac
+*.m4a
+transcript.txt
+summary.txt
+evaluation_results.txt
